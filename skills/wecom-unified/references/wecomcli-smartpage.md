@@ -11,6 +11,7 @@
 - 向智能文档页面追加 / 全量覆盖内容
 - 修改 / 替换 / 删除 / 插入页面里某个组件
 - 获取智能文档内置智能表格
+- 下载智能文档页面内的文件/附件
 
 ### 不适用：
 - 把智能文档下载或导出为 PDF / Word / 图片 → 告知用户前往企业微信客户端的文档菜单使用「导出」功能
@@ -64,7 +65,8 @@
 | 在页面末尾追加内容 | [编辑 API — 追加内容到页面](wecomcli-smartpage-edit.md#追加内容到页面-smartpage-pages-append) |
 | 全量覆盖页面内容 | [编辑 API — 覆盖页面内容](wecomcli-smartpage-edit.md#覆盖页面内容-smartpage-pages-overwrite) |
 | 修改/替换/删除/插入页面里某个组件（block 级） | [编辑 API — 编辑页面 Block](wecomcli-smartpage-edit.md#编辑页面-block-smartpage-blocks-update) |
-| 上传本地图片/文件到文档空间（拿 URL 后插入智能文档） | [编辑 API — 上传附件到文档空间](wecomcli-smartpage-edit.md#上传附件到文档空间) |
+| 上传本地图片到文档空间（获取图片 URL） | [编辑 API — 上传图片到文档空间](wecomcli-smartpage-edit.md#上传图片到文档空间) |
+| 插入/导入/上传/下载 HTML、PDF、Office 文档、压缩包等非图片文件 | [MDX 文件组件](wecomcli-smartpage-mdx-syntax.md#file-文件) |
 | 读取并修改已有智能文档内容（多接口编排工作流） | [编辑 API — 工作流二](wecomcli-smartpage-edit.md#工作流二-读取并修改已有智能文档内容) |
 | 获取智能文档内置的数据表（拿到表 ID 再委托 `wecomcli-smartsheet.md`） | [编辑 API — 获取关联数据表信息](wecomcli-smartpage-edit.md#获取关联的数据表信息-smartpage-databases-get) |
 | 查 MDX 语法 | [MDX 语法参考](wecomcli-smartpage-mdx-syntax.md) |
